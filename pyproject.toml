@@ -1,0 +1,13 @@
+[project]
+name = "lambda-rest"
+version = "0.1.0"
+description = "Minimal AWS Lambda REST endpoint deployed via Docker"
+readme = "README.md"
+license = {text = "MIT"}
+dependencies = [
+    "requests>=2.32.0",
+]
+requires-python = ">=3.10"
+
+[tool.uv]
+package = true
